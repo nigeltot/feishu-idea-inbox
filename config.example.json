@@ -1,0 +1,20 @@
+{
+  "_说明": "复制成 config.json 由 python3 inbox.py init 自动完成；chat_id / base_token / table_id 由 create-chat、create-base 自动写入。config.json 不进 Git。",
+  "profile": "",
+  "bot_app_id": "cli_xxxxxxxxxxxxxxxx",
+  "me_open_id": "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "chat_id": "",
+  "base_token": "",
+  "table_id": "",
+  "base_url": "",
+  "agent_name": "AI",
+  "owners": ["AI", "我"],
+  "tags": {
+    "#我": "我",
+    "#ai": "AI",
+    "#学习": "AI"
+  },
+  "reminder": "feishu_task",
+  "remind_before_minutes": 0,
+  "utc_offset_hours": 8
+}

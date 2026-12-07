@@ -1,0 +1,9 @@
+# 你自己的配置和运行状态，永远不进 Git
+config.json
+state/
+work/
+产出/
+__pycache__/
+*.pyc
+.DS_Store
+lark-im-resources/
