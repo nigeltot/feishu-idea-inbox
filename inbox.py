@@ -25,6 +25,8 @@ import os
 import shutil
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from inboxlib.core import (
     BASIS, CONFIG_PATH, FINAL, ROOT, STATUSES, TYPES, WORK_DIR, Lark, LarkError, Table, entry_id,
     fmt_dt, load_config, lock, now, parse_local, read_state, save_config, schema, send_to_chat,
