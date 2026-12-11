@@ -221,6 +221,11 @@ def cmd_ingest(a):
         items = json.load(open(a.items, encoding="utf-8"))
         if isinstance(items, dict):
             items = items.get("items", [])
+    # 负责方写成通用的“AI”时，换成 config.json 里 AI 的名字（用户可能把 AI 改名成 Claude / Codex）
+    agent = cfg.get("agent_name", "AI")
+    for it in items:
+        if str(it.get("负责方", "")).strip().lower() == "ai" and "AI" not in owners:
+            it["负责方"] = agent
     problems = {}
     for i, it in enumerate(items):
         e = _validate_item(it, msgs, owners)
